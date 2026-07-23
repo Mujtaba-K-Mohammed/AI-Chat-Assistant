@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat Assistant</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="chat-container">
+      <header>
+        <h2>
+          <i class="fa-solid fa-robot"></i>
+          AI Chat Assistant
+        </h2>
+
+        <button id="clearChat">
+          <i class="fa-solid fa-trash"></i>
+          Clear
+        </button>
+      </header>
+
+      <div class="chat-box" id="chatBox">
+        <div class="message ai">Hello 👋 How can I help you today?</div>
+      </div>
+
+      <div class="input-area">
+        <input type="text" id="userInput" placeholder="Ask anything..." />
+
+        <button id="sendBtn">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
